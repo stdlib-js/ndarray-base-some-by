@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-20)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17729](https://github.com/stdlib-js/stdlib/issues/17729)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`0153054`](https://github.com/stdlib-js/stdlib/commit/0153054dcc623cec0d88e6086e92f99ccbfbd2d9) - **fix:** use correct loop bounds in 4d kernels [(#17730)](https://github.com/stdlib-js/stdlib/pull/17730) _(by Madhav Sai)_
 -   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
 -   [`7fab453`](https://github.com/stdlib-js/stdlib/commit/7fab4532629dccd39b59721b833da8a9128a3dec) - **bench:** refactor to use string interpolation in `ndarray/base` [(#11436)](https://github.com/stdlib-js/stdlib/pull/11436) _(by Karan Anand, Athan Reines)_
 
@@ -25,10 +48,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Madhav Sai
 -   Philipp Burckhardt
 
 </section>
